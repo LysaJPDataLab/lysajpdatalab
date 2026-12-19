@@ -27,8 +27,6 @@ Con un fuerte perfil analítico y enfoque en la mejora continua, estoy consolida
 | **✨ IA Aplicada y Automatización** | <img alt="OpenAI" title="OpenAI" width="28px" src="https://img.icons8.com/nolan/64/chatgpt.png" /> &nbsp; <img alt="Gemini" title="Gemini" width="28px" src="https://commons.wikimedia.org/wiki/Special:FilePath/Google-gemini-icon.svg" /> &nbsp; <img alt="n8n" title="n8n" width="28px" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> |
 | **🎨 Design** | <img alt="Canva" title="Canva" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> <img alt="Google Stitch" title="Google Stitch" width="28px" src="https://github.com/user-attachments/assets/d8a4402a-ee45-40e6-a48e-82e14afd88a8" /> |
 
-<br/>
-
 ### 🏆 Logros y Certificaciones
 
 | Insignia | Certificación / Logro | Institución | Emisión | Verificación |
