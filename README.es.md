@@ -29,8 +29,6 @@ Con un fuerte perfil analítico y enfoque en la mejora continua, estoy consolida
 
 <br/>
 
----
-
 ### 🏆 Logros y Certificaciones
 
 | Insignia | Certificación / Logro | Institución | Emisión | Verificación |
