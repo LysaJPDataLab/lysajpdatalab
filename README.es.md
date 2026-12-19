@@ -35,3 +35,11 @@ Con un fuerte perfil analítico y enfoque en la mejora continua, estoy consolida
 | :---: | :--- | :---: | :---: | :---: |
 | <img width="90" src="https://github.com/user-attachments/assets/9507de81-9772-4ac5-8f6e-f1f617d9e877" alt="Subcampeona Hackathon ONE G10"/> | **🥈 Subcampeona — Hackathon ONE 2026 - G10 BRASIL**<br><sub>2.º puesto nacional con el Equipo 26 • MentorIA Tech - Plataforma de generación de contenido educativo personalizado • RAG, Gemini, Groq, Pydantic v2, Streamlit, OCI</sub> | Alura / Oracle Next Education - ONE / NoCountry | NOV/2026 | [Ver Repositorio](https://github.com/No-Country-simulation/G10-BRASIL-equipo-26) |
 | <img width="90" src="https://github.com/user-attachments/assets/573a5b38-a528-4d51-8b37-159fccb3ddac" alt="Oracle AI Badge"/> | **Oracle Cloud Infrastructure AI Certified Foundations Associate** | Oracle | SEP/2026 | [Validar Credencial](https://catalog-education.oracle.com/pls/certview/sharebadge?id=9D0B015A07035497D9A1F258E74BD10A3A45B99DF190186FF5FA5083E9D1FD77) |
+
+### 📊 Estadísticas
+
+<p align="left">
+  <img height="180" src="https://streak-stats.demolab.com/?user=LysaJPDataLab&theme=tokyonight&locale=es" alt="GitHub Streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=LysaJPDataLab&show_icons=true&theme=tokyonight&include_all_commits=true&locale=es" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LysaJPDataLab&theme=tokyonight&layout=compact&custom_title=Tecnolog%C3%ADas&langs_count=9" alt="Tecnologías" />
+</p>
