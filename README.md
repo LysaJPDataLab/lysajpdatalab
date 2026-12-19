@@ -46,8 +46,8 @@ Com perfil analítico e orientada à melhoria contínua, venho consolidando minh
 
 | Emblema | Certificação / Conquista | Instituição | Emissão | Verificação |
 | :---: | :--- | :---: | :---: | :---: |
+| <img width="90" src="https://github.com/user-attachments/assets/06a13400-42dd-451d-ba9f-8a6683a4797f" alt="Vice-Campeã Hackathon ONE G10"/> | **🥈 Vice-Campeã — Hackathon ONE 2026 - G10 BRASIL**<br><sub>2º lugar nacional com a Equipe 26 • MentorIA Tech - Plataforma de geração de conteúdo educacional personalizado • RAG, Gemini, Groq, Pydantic v2, Streamlit, OCI</sub> | Alura / Oracle Next Education - ONE / NoCountry | NOV/2026 | [Ver Repositório](https://github.com/No-Country-simulation/G10-BRASIL-equipo-26) |
 | <img width="90" src="https://github.com/user-attachments/assets/573a5b38-a528-4d51-8b37-159fccb3ddac" alt="Oracle AI Badge"/> | **Oracle Cloud Infrastructure AI Certified Foundations Associate** | Oracle | SET/2026 | [Validar Credencial](https://catalog-education.oracle.com/pls/certview/sharebadge?id=9D0B015A07035497D9A1F258E74BD10A3A45B99DF190186FF5FA5083E9D1FD77) |
-| <img width="90" src="https://github.com/user-attachments/assets/22edc971-fc21-45ce-829c-96076364739d" alt="Challenge ONE"/> | **Challenge Alura Agente - ONE** | Alura / Oracle Next Education - ONE | AGO/2026 | — |
 
 <!-- ### 📊 Estatísticas
 <p>
