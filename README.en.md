@@ -29,8 +29,6 @@ With a strong analytical mindset and focus on continuous improvement, I am build
 
 <br/>
 
----
-
 ### 🏆 Achievements & Certifications
 
 | Badge | Certification / Achievement | Institution | Issued | Verification |
