@@ -37,10 +37,7 @@ Com perfil analítico e orientada à melhoria contínua, venho consolidando minh
 | **🗄️ Bancos de Dados & Cloud** | <img alt="Oracle Cloud" title="Oracle Cloud" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" /> &nbsp; <img alt="Azure SQL" title="Azure SQL" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" /> &nbsp; <img alt="MySQL" title="MySQL" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" /> |
 | **✨ IA Aplicada & Automação** | <img alt="OpenAI" title="OpenAI" width="28px" src="https://img.icons8.com/nolan/64/chatgpt.png" /> &nbsp; <img alt="Gemini" title="Gemini" width="28px" src="https://commons.wikimedia.org/wiki/Special:FilePath/Google-gemini-icon.svg" /> &nbsp; <img alt="n8n" title="n8n" width="28px" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> |
 | **🎨 Design** | <img alt="Canva" title="Canva" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" /> |
-
 <br/>
-
----
 
 ### 🏆 Conquistas e Certificações
 
